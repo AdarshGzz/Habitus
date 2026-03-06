@@ -10,7 +10,9 @@ const Index = () => {
     <div className="min-h-screen bg-background p-4 md:p-6">
       {/* Header */}
       <div className="mb-4">
-        <h1 className="text-3xl font-serif font-bold text-foreground italic">June</h1>
+        <h1 className="text-3xl font-serif font-bold text-foreground italic">
+          {new Date().toLocaleDateString("en-US", { month: "long" })}
+        </h1>
         <p className="text-xs text-muted-foreground uppercase tracking-widest font-sans">
           Habit Tracker
         </p>

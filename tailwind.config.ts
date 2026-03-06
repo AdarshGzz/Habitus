@@ -72,6 +72,9 @@ export default {
         "chart-pink": "hsl(var(--chart-pink))",
         "chart-mint": "hsl(var(--chart-mint))",
         "chart-amber": "hsl(var(--chart-amber))",
+        "chart-green": "hsl(var(--chart-green))",
+        "chart-yellow": "hsl(var(--chart-yellow))",
+        "chart-purple": "hsl(var(--chart-purple))",
       },
       borderRadius: {
         lg: "var(--radius)",
